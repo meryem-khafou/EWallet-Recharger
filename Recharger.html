@@ -1,0 +1,48 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="/src/CSS/Transferer.css">
+    </head>
+  
+    <body>
+  <h1>Recharger</h1><br>
+  <center>
+    <div  class="container">
+      <h3><b>Mes cartes</b></h3> 
+        <table border="2px">
+  <thead>
+    <tr>
+      <th>id</th>
+      <th>type</th>
+      <th>numero</th>
+      <th>solde</th>
+    </tr>
+  </thead>
+  <tbody id="cartBody">
+    <!-- Les cartes seront injectées ici -->
+  </tbody>
+</table>
+    </div><br>
+    <select name="" id="choisirCart">
+      <option value="" >Choisir une carte selon le type :</option>
+      
+      
+    </select>
+    <br>
+     <div class="container">
+    <table>
+      <tr>
+        <td><b>Montant</b></td>
+        <td><input type="number" id="montantR"></td>
+      </tr>
+      <tr>
+        <td colspan="2"><button id="okR">OK</button></td>
+      </tr>
+    </table>
+
+    <img src="https://static.vecteezy.com/ti/vecteur-libre/t2/3586617-recharger-ajouter-votre-solde-argent-illustrationle-sur-un-appareil-de-telephone-mobile-pour-application-financiere-e-wallet-ou-concept-de-monnaie-numerique-vectoriel.jpg" alt="Transfert">
+  </div>
+  </center>
+  <script  type="module" src="/src/Controller/RechargerController.js"></script>
+</body>
+
+</html>
